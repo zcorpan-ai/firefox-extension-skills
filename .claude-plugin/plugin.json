@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "firefox-extension-skills",
+  "version": "0.1.0",
+  "description": "Creating, releasing and syncing Firefox extensions published on AMO",
+  "author": {
+    "name": "Simon Pieters"
+  }
+}

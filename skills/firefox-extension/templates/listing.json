@@ -1,0 +1,12 @@
+{
+  "slug": "EDIT-slug",
+  "summary": { "en-US": "EDIT: one or two sentences." },
+  "description": { "en-US": "EDIT: what it does, what it sends where, and any setup it needs." },
+  "categories": { "firefox": ["web-development"] },
+  "homepage": { "en-US": "https://github.com/OWNER/REPO" },
+  "support_url": { "en-US": "https://github.com/OWNER/REPO/issues" },
+  "version": {
+    "license": "MIT",
+    "approval_notes": "What it does: EDIT.\n\nPermissions: EDIT, each with why it is needed.\n\nSource: EDIT which shipped files are generated, and that the build steps are in BUILD.md (environment, commands).\n\nTesting: EDIT how a reviewer can try it, including any account, key or helper they need."
+  }
+}

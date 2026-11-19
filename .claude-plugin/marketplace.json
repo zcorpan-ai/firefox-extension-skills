@@ -1,0 +1,14 @@
+{
+  "name": "firefox-extension-skills",
+  "owner": {
+    "name": "Simon Pieters"
+  },
+  "description": "Creating, releasing and syncing Firefox extensions published on AMO",
+  "plugins": [
+    {
+      "name": "firefox-extension-skills",
+      "source": "./",
+      "description": "Creating, releasing and syncing Firefox extensions published on AMO"
+    }
+  ]
+}
