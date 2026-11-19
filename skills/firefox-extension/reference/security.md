@@ -1,6 +1,6 @@
 # Security
 
-Reason about this extension's threat model from the ground up. A checklist from another extension may not apply; use the two examples below to see what the reasoning looks like, not what to conclude.
+If the repo already has a written threat model, start from it: check it still matches the extension, update it, and reason about what the change adds. Otherwise reason from the ground up. A checklist from another extension may not apply; use the two examples below to see what the reasoning looks like, not what to conclude.
 
 ## Reason
 

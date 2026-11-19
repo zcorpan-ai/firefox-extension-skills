@@ -32,9 +32,8 @@ ADDON_PAGE = "https://addons.mozilla.org/en-US/developers/addon/EDIT-slug/versio
 PACKAGE_DIR = "."  # the directory web-ext signs: "." or a build output such as "dist"
 SOURCE_PREFIX = "EDIT-name-source"  # source package: <prefix>-<version>.zip
 BRANCH = "main"
-CHECKS = [  # run before the release commit; each is an argv list
-    # ["npm", "test"],
-    # ["npx", "web-ext", "lint", "-s", PACKAGE_DIR],
+CHECKS = [  # run before the release commit; each is an argv list; add the repo's tests
+    ["npx", "web-ext", "lint", "-s", PACKAGE_DIR],
 ]
 BUILD = []  # argv list that builds PACKAGE_DIR, e.g. ["npm", "run", "build"], run after the bump
 
@@ -86,6 +85,8 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="check and build the source package; change nothing")
     args = parser.parse_args()
 
+    if "EDIT" in REPO + ADDON_PAGE + SOURCE_PREFIX or REPO == "OWNER/REPO":
+        sys.exit("Edit the constants at the top of scripts/release.py first.")
     check_clean_branch()
     manifest_path = ROOT / "manifest.json"
     manifest = json.loads(manifest_path.read_text())
