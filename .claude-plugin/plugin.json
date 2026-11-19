@@ -3,6 +3,7 @@
   "name": "firefox-extension-skills",
   "version": "0.1.0",
   "description": "Creating, releasing and syncing Firefox extensions published on AMO",
+  "license": "MIT",
   "author": {
     "name": "Simon Pieters"
   }
