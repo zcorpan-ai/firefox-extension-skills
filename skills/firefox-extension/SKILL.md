@@ -25,6 +25,7 @@ Read only the reference file for the phase you're in. Rules there come from AMO'
 
 - Decide whether source is required (`reference/amo-rules.md`): any minified, bundled, transpiled or generated shipped file needs it. Tell the user which case this is, and put the answer in BUILD.md and the reviewer notes.
 - List the package (`web-ext build`, then `unzip -l`) and confirm nothing unintended ships.
+- Compare the listing, privacy policy and reviewer notes with what changed since the last release, and update them (`reference/amo-rules.md` §Policies and §Listing). `--amo-metadata` carries the listing and notes; a changed privacy policy needs `templates/amo_listing.py`, after the user approves.
 - Make sure no placeholder is left: `grep -rnE "EDIT|OWNER/REPO" scripts amo *.md`.
 - Don't sign, submit, tag or push without the user's approval, unless the repo's CLAUDE.md authorizes it.
 
