@@ -12,6 +12,8 @@ If the repo has its own release docs or scripts (RELEASING.md, SYNCING.md, `scri
 
 Failure handling is in the script: if nothing reached AMO it undoes the commit and bump; if AMO has the version, it keeps them and prints the commands to finish by hand.
 
+If `web-ext sign` fails with `Forbidden` and asks to accept the Firefox Add-on Distribution Agreement, AMO has new terms that only the account owner can accept, at https://addons.mozilla.org/en-US/developers/addon/api/key/. Nothing was submitted. Stop and tell the user; rerun once they've accepted. Before they do, it's worth checking the new terms and policies against the extension.
+
 By hand (no script): `web-ext lint`, `web-ext build --overwrite-dest --artifacts-dir ../web-ext-artifacts`, list the zip, source package, `web-ext sign`.
 
 Approval to sign, submit, tag and push is the user's, as in SKILL.md. A dry run (`--dry-run`) runs the checks and writes the source package into `web-ext-artifacts/` (overwriting a same-named file), needs no credentials and sends nothing; step 5's rebuild check isn't part of it, so do that by hand when there's a build.

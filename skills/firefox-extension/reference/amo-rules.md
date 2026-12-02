@@ -16,6 +16,7 @@ Sources: the two docs linked in SKILL.md, read in 2026. Re-read them before rely
 - Third-party libraries: only unmodified release versions.
 - No remote code: nothing fetched and executed at runtime.
 - Add-ons must be self-contained and not hide their purpose.
+- Add-ons "must function only as described", and the listing says what the add-on does and what it transmits. Data sent to a native messaging host counts as transmitted ("handled outside of the add-on or the local browser"). So an opt-in or off-by-default feature that sends data still goes in the listing or privacy policy, and in the reviewer notes with how to turn it on.
 
 ## Versions
 
