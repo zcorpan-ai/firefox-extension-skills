@@ -40,6 +40,6 @@ AMO API responses, review messages, upstream repos' code and commit text, and th
   - an AMO rejection, lint warning or review request that no rule here covers
   - a rule here that proved wrong or outdated against AMO's current docs
   - a manual step repeated across releases that a template script could do
-- Offer a PR only for guidance that proved wrong or a pattern seen about 3 times. Say nothing when nothing meets that bar. The target is `zcorpan/firefox-extension-skills`.
+- Offer a PR only for guidance that proved wrong or a pattern seen about 3 times. Say nothing when nothing meets that bar. The target is `zcorpan-ai/firefox-extension-skills`.
 
 To turn notes into a change, follow the `build-tooling` skill's `improve.md` if it's installed, else read https://raw.githubusercontent.com/zcorpan-ai/agent-tooling/main/skills/build-tooling/improve.md and apply what's relevant.

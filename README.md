@@ -14,13 +14,13 @@ It only applies to extensions published, or about to be published, on AMO. Templ
 From Claude Code:
 
 ```
-/plugin marketplace add zcorpan/firefox-extension-skills
+/plugin marketplace add zcorpan-ai/firefox-extension-skills
 /plugin install firefox-extension-skills@firefox-extension-skills
 ```
 
 Or clone it and symlink it into your skills directory:
 
 ```
-git clone git@github.com:zcorpan/firefox-extension-skills ~/git/zcorpan/firefox-extension-skills
-ln -s ~/git/zcorpan/firefox-extension-skills ~/.claude/skills/firefox-extension-skills
+git clone git@github.com:zcorpan-ai/firefox-extension-skills ~/git/zcorpan-ai/firefox-extension-skills
+ln -s ~/git/zcorpan-ai/firefox-extension-skills ~/.claude/skills/firefox-extension-skills
 ```
