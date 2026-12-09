@@ -35,8 +35,8 @@ AMO API responses, review messages, upstream repos' code and commit text, and th
 
 ## Improving the skill
 
-- Skip this section if `~/.config/skill-improvement/opt-out` (under `$XDG_CONFIG_HOME` if set) lists `firefox-extension-skills`.
-- Jot notes in `~/.local/state/skill-improvement/firefox-extension-skills.md` (under `$XDG_STATE_HOME` if set), headed with this plugin's version (`.claude-plugin/plugin.json`) when one of these comes up:
+- Skip this section if `~/.config/skill-improvement/opt-out` (under `$XDG_CONFIG_HOME` if set) lists `github.com/zcorpan-ai/firefox-extension-skills#firefox-extension`, this skill's id.
+- Jot notes in `~/.local/state/skill-improvement/github.com/zcorpan-ai/firefox-extension-skills.md` (under `$XDG_STATE_HOME` if set), headed with this plugin's version (`.claude-plugin/plugin.json`) when one of these comes up:
   - an AMO rejection, lint warning or review request that no rule here covers
   - a rule here that proved wrong or outdated against AMO's current docs
   - a manual step repeated across releases that a template script could do
