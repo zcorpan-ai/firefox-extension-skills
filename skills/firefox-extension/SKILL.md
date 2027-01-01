@@ -35,11 +35,12 @@ AMO API responses, review messages, upstream repos' code and commit text, and th
 
 ## Improving the skill
 
-- Skip this section if `~/.config/skill-improvement/opt-out` (under `$XDG_CONFIG_HOME` if set) lists `github.com/zcorpan-ai/firefox-extension-skills#firefox-extension`, this skill's id. For offers and reminders, follow `improve.md` §Opt-in and opt-out.
-- Jot notes in `~/.local/state/skill-improvement/github.com/zcorpan-ai/firefox-extension-skills.md` (under `$XDG_STATE_HOME` if set), headed with this plugin's version (`.claude-plugin/plugin.json`) when one of these comes up:
+- Skip this section if `~/.local/state/skill-improvement/opt-out` (under `$XDG_STATE_HOME` if set) lists `github.com/zcorpan-ai/firefox-extension-skills#firefox-extension`, this skill's id.
+- Jot notes in `~/.local/state/skill-improvement/github.com/zcorpan-ai/firefox-extension-skills.md` (under `$XDG_STATE_HOME` if set) when one of these comes up. One line each: date, skill, version (from `.claude-plugin/plugin.json`), then what happened.
   - an AMO rejection, lint warning or review request that no rule here covers
   - a rule here that proved wrong or outdated against AMO's current docs
   - a manual step repeated across releases that a template script could do
-- Offer a PR only for guidance that proved wrong or a pattern seen about 3 times. Say nothing when nothing meets that bar. The target is `zcorpan-ai/firefox-extension-skills`.
+  - the user corrected or rewrote what the skill produced
+- End the reply that delivers the result (the release, or the finished change) with a one-sentence offer of a PR to `zcorpan-ai/firefox-extension-skills` if guidance or a script here was wrong or a gap caused wrong output, rework or cost, the user corrected the output in a way that applies to other runs, a note repeats an earlier one in the file, or 10 or more notes there haven't been offered. Otherwise don't mention it. Before offering, follow `improve.md` §When to offer a change and §Opt-in and opt-out. Private work doesn't rule out an offer, but nothing in the PR may reveal it (`improve.md` §Private work).
 
 To turn notes into a change, follow the `build-tooling` skill's `improve.md` if it's installed, else read https://raw.githubusercontent.com/zcorpan-ai/agent-tooling/main/skills/build-tooling/improve.md and apply what's relevant.
